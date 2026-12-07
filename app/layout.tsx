@@ -14,6 +14,13 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "/",
   },
+  // Site-wide noindex — content has moved to the new site. Applies to every
+  // route via the root layout's metadata (routes don't define their own
+  // `robots`, so nothing overrides this), reinforcing app/robots.ts below.
+  robots: {
+    index: false,
+    follow: false,
+  },
   openGraph: {
     title: "Penaxis | AI, Software Development & Growth Agency",
     description:
